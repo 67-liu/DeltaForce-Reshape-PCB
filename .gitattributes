@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.svg -text
+*.glb binary
+*.eprj2 binary
+*.epro2 binary
+*.zip binary
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.pdf binary
+*.webp binary
